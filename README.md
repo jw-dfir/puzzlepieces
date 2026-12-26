@@ -111,3 +111,5 @@ Cache-layout research and the legacy palette are based on [ANSSI bmc-tools](http
 The source is distributed under CeCILL 2.1. See [LICENSE.txt](LICENSE.txt) and [NOTICE.txt](NOTICE.txt). Dependencies retain their respective licences, including PyQt6’s GPL/commercial terms.
 
 No external extraction tool, model download or runtime network connection is required.
+
+Background on the artefact: [DFIR techniques for dealing with RDP Bitmap Cache](https://jwdfir.com/articles/the-remote-desktop-puzzle-dfir-techniques-for-dealing-with-rdp-bitmap-cache/)
